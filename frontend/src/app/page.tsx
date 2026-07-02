@@ -41,8 +41,8 @@ export default function Home() {
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const transcriptRef = useRef<HTMLDivElement>(null);
 
-  const BACKEND = "ws://127.0.0.1:8000/api/agent/voice";
-  const API = "http://127.0.0.1:8000";
+  const BACKEND = "wss://caller-karta.onrender.com/api/agent/voice";
+  const API = "https://caller-karta.onrender.com";
 
   // Auto-scroll transcript
   useEffect(() => {

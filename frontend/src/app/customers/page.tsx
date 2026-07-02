@@ -25,7 +25,7 @@ export default function CustomersPage() {
   const [loading, setLoading] = useState(true);
   const [expanded, setExpanded] = useState<string | null>(null);
 
-  const API = "http://127.0.0.1:8000";
+  const API = "https://caller-karta.onrender.com";
 
   const fetchCalls = () => {
     fetch(`${API}/api/calls/history`)
